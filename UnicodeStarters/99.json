@@ -1,0 +1,34 @@
+[
+  {
+    "type": "keyboard",
+    "key": "cmd"
+  },
+  {
+    "type": "keyboard",
+    "key": "print_screen"
+  },
+  {
+    "type": "keyboard",
+    "key": "esc"
+  },
+  {
+    "type": "keyboard",
+    "key": "alt"
+  },
+  {
+    "type": "keyboard",
+    "key": "tab"
+  },
+  {
+    "type": "wait",
+    "key": 0.4
+  },
+  {
+    "type": "keyboard",
+    "key": "ctrl"
+  },
+  {
+    "type": "keyboard",
+    "key": "v"
+  }
+]

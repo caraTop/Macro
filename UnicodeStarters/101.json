@@ -1,0 +1,11 @@
+[
+  {
+    "type": "mouse",
+    "key": {
+      "start": {"x": 300, "y": 300},
+      "end": {"x": 700, "y": 300},
+      "button": "left",
+      "count": 2
+    }
+  }
+]
